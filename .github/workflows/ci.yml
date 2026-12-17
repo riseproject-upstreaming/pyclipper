@@ -45,7 +45,7 @@ jobs:
       fail-fast: false
       matrix:
         # macos-15-intel is x86_64; macos-latest is arm64
-        os: [macos-15-intel, windows-latest]
+        os: [windows-latest]
         arch: [auto64]
         build: ["*"]
         skip: ["pp*"]
@@ -64,11 +64,6 @@ jobs:
             arch: auto64
             type: pypy
             build: "pp311-manylinux*"
-
-          - os: macos-latest
-            arch: universal2
-            build: "*"
-            skip: "pp*"
 
           - os: windows-latest
             arch: auto32
